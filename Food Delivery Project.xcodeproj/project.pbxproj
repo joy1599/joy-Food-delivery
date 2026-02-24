@@ -1,0 +1,674 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		16E42FC02F369B75009DAEFD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 16E42FAA2F369B74009DAEFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 16E42FB12F369B74009DAEFD;
+			remoteInfo = "Food Delivery Project";
+		};
+		16E42FCA2F369B75009DAEFD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 16E42FAA2F369B74009DAEFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 16E42FB12F369B74009DAEFD;
+			remoteInfo = "Food Delivery Project";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		16E42FB22F369B74009DAEFD /* Food Delivery Project.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Food Delivery Project.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		16E42FBF2F369B75009DAEFD /* Food Delivery ProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Food Delivery ProjectTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		16E42FC92F369B75009DAEFD /* Food Delivery ProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Food Delivery ProjectUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		16E42FB42F369B74009DAEFD /* Food Delivery Project */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Food Delivery Project";
+			sourceTree = "<group>";
+		};
+		16E42FC22F369B75009DAEFD /* Food Delivery ProjectTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Food Delivery ProjectTests";
+			sourceTree = "<group>";
+		};
+		16E42FCC2F369B75009DAEFD /* Food Delivery ProjectUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Food Delivery ProjectUITests";
+			sourceTree = "<group>";
+		};
+		16E42FDF2F36A27C009DAEFD /* Signup */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Signup;
+			sourceTree = "<group>";
+		};
+		16E430BC2F36DCAD009DAEFD /* DashboardView */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DashboardView;
+			sourceTree = "<group>";
+		};
+		16E430BD2F36DCF8009DAEFD /* OTP */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OTP;
+			sourceTree = "<group>";
+		};
+		16E430C52F3D3036009DAEFD /* utlility */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = utlility;
+			sourceTree = "<group>";
+		};
+		16E430D52F3D5CFE009DAEFD /* modal */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = modal;
+			sourceTree = "<group>";
+		};
+		16E430DA2F3D5D94009DAEFD /* FoodList */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoodList;
+			sourceTree = "<group>";
+		};
+		16E431692F3EBF7A009DAEFD /* Settings */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		16E431732F3EC05D009DAEFD /* UserData */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UserData;
+			sourceTree = "<group>";
+		};
+		16E431802F3EC54B009DAEFD /* Profile */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		16E4318E2F3FB48C009DAEFD /* FoodDetail */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoodDetail;
+			sourceTree = "<group>";
+		};
+		16E431932F3FB576009DAEFD /* Cart */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Cart;
+			sourceTree = "<group>";
+		};
+		16E431AA2F43D28C009DAEFD /* Card */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Card;
+			sourceTree = "<group>";
+		};
+		16E431D12F454730009DAEFD /* Signin */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Signin;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		16E42FAF2F369B74009DAEFD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16E42FBC2F369B75009DAEFD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16E42FC62F369B75009DAEFD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		16E42FA92F369B74009DAEFD = {
+			isa = PBXGroup;
+			children = (
+				16E431D12F454730009DAEFD /* Signin */,
+				16E431AA2F43D28C009DAEFD /* Card */,
+				16E431932F3FB576009DAEFD /* Cart */,
+				16E4318E2F3FB48C009DAEFD /* FoodDetail */,
+				16E431802F3EC54B009DAEFD /* Profile */,
+				16E431732F3EC05D009DAEFD /* UserData */,
+				16E431692F3EBF7A009DAEFD /* Settings */,
+				16E430DA2F3D5D94009DAEFD /* FoodList */,
+				16E430D52F3D5CFE009DAEFD /* modal */,
+				16E430C52F3D3036009DAEFD /* utlility */,
+				16E430BD2F36DCF8009DAEFD /* OTP */,
+				16E430BC2F36DCAD009DAEFD /* DashboardView */,
+				16E42FDF2F36A27C009DAEFD /* Signup */,
+				16E42FB42F369B74009DAEFD /* Food Delivery Project */,
+				16E42FC22F369B75009DAEFD /* Food Delivery ProjectTests */,
+				16E42FCC2F369B75009DAEFD /* Food Delivery ProjectUITests */,
+				16E42FB32F369B74009DAEFD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		16E42FB32F369B74009DAEFD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16E42FB22F369B74009DAEFD /* Food Delivery Project.app */,
+				16E42FBF2F369B75009DAEFD /* Food Delivery ProjectTests.xctest */,
+				16E42FC92F369B75009DAEFD /* Food Delivery ProjectUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16E42FB12F369B74009DAEFD /* Food Delivery Project */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16E42FD32F369B75009DAEFD /* Build configuration list for PBXNativeTarget "Food Delivery Project" */;
+			buildPhases = (
+				16E42FAE2F369B74009DAEFD /* Sources */,
+				16E42FAF2F369B74009DAEFD /* Frameworks */,
+				16E42FB02F369B74009DAEFD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				16E42FB42F369B74009DAEFD /* Food Delivery Project */,
+				16E42FDF2F36A27C009DAEFD /* Signup */,
+				16E430BC2F36DCAD009DAEFD /* DashboardView */,
+				16E430BD2F36DCF8009DAEFD /* OTP */,
+				16E430C52F3D3036009DAEFD /* utlility */,
+				16E430D52F3D5CFE009DAEFD /* modal */,
+				16E430DA2F3D5D94009DAEFD /* FoodList */,
+				16E431692F3EBF7A009DAEFD /* Settings */,
+				16E431732F3EC05D009DAEFD /* UserData */,
+				16E431802F3EC54B009DAEFD /* Profile */,
+				16E4318E2F3FB48C009DAEFD /* FoodDetail */,
+				16E431932F3FB576009DAEFD /* Cart */,
+				16E431AA2F43D28C009DAEFD /* Card */,
+				16E431D12F454730009DAEFD /* Signin */,
+			);
+			name = "Food Delivery Project";
+			packageProductDependencies = (
+			);
+			productName = "Food Delivery Project";
+			productReference = 16E42FB22F369B74009DAEFD /* Food Delivery Project.app */;
+			productType = "com.apple.product-type.application";
+		};
+		16E42FBE2F369B75009DAEFD /* Food Delivery ProjectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16E42FD62F369B75009DAEFD /* Build configuration list for PBXNativeTarget "Food Delivery ProjectTests" */;
+			buildPhases = (
+				16E42FBB2F369B75009DAEFD /* Sources */,
+				16E42FBC2F369B75009DAEFD /* Frameworks */,
+				16E42FBD2F369B75009DAEFD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				16E42FC12F369B75009DAEFD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				16E42FC22F369B75009DAEFD /* Food Delivery ProjectTests */,
+			);
+			name = "Food Delivery ProjectTests";
+			packageProductDependencies = (
+			);
+			productName = "Food Delivery ProjectTests";
+			productReference = 16E42FBF2F369B75009DAEFD /* Food Delivery ProjectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		16E42FC82F369B75009DAEFD /* Food Delivery ProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16E42FD92F369B75009DAEFD /* Build configuration list for PBXNativeTarget "Food Delivery ProjectUITests" */;
+			buildPhases = (
+				16E42FC52F369B75009DAEFD /* Sources */,
+				16E42FC62F369B75009DAEFD /* Frameworks */,
+				16E42FC72F369B75009DAEFD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				16E42FCB2F369B75009DAEFD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				16E42FCC2F369B75009DAEFD /* Food Delivery ProjectUITests */,
+			);
+			name = "Food Delivery ProjectUITests";
+			packageProductDependencies = (
+			);
+			productName = "Food Delivery ProjectUITests";
+			productReference = 16E42FC92F369B75009DAEFD /* Food Delivery ProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		16E42FAA2F369B74009DAEFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					16E42FB12F369B74009DAEFD = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					16E42FBE2F369B75009DAEFD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 16E42FB12F369B74009DAEFD;
+					};
+					16E42FC82F369B75009DAEFD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 16E42FB12F369B74009DAEFD;
+					};
+				};
+			};
+			buildConfigurationList = 16E42FAD2F369B74009DAEFD /* Build configuration list for PBXProject "Food Delivery Project" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 16E42FA92F369B74009DAEFD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 16E42FB32F369B74009DAEFD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16E42FB12F369B74009DAEFD /* Food Delivery Project */,
+				16E42FBE2F369B75009DAEFD /* Food Delivery ProjectTests */,
+				16E42FC82F369B75009DAEFD /* Food Delivery ProjectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		16E42FB02F369B74009DAEFD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16E42FBD2F369B75009DAEFD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16E42FC72F369B75009DAEFD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		16E42FAE2F369B74009DAEFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16E42FBB2F369B75009DAEFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16E42FC52F369B75009DAEFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		16E42FC12F369B75009DAEFD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 16E42FB12F369B74009DAEFD /* Food Delivery Project */;
+			targetProxy = 16E42FC02F369B75009DAEFD /* PBXContainerItemProxy */;
+		};
+		16E42FCB2F369B75009DAEFD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 16E42FB12F369B74009DAEFD /* Food Delivery Project */;
+			targetProxy = 16E42FCA2F369B75009DAEFD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		16E42FD12F369B75009DAEFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		16E42FD22F369B75009DAEFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		16E42FD42F369B75009DAEFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Joy.Food-Delivery-Project";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		16E42FD52F369B75009DAEFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Joy.Food-Delivery-Project";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		16E42FD72F369B75009DAEFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Joy.Food-Delivery-ProjectTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Food Delivery Project.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Food Delivery Project";
+			};
+			name = Debug;
+		};
+		16E42FD82F369B75009DAEFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Joy.Food-Delivery-ProjectTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Food Delivery Project.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Food Delivery Project";
+			};
+			name = Release;
+		};
+		16E42FDA2F369B75009DAEFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Joy.Food-Delivery-ProjectUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Food Delivery Project";
+			};
+			name = Debug;
+		};
+		16E42FDB2F369B75009DAEFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDGR3Y9QRW;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Joy.Food-Delivery-ProjectUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Food Delivery Project";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16E42FAD2F369B74009DAEFD /* Build configuration list for PBXProject "Food Delivery Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16E42FD12F369B75009DAEFD /* Debug */,
+				16E42FD22F369B75009DAEFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		16E42FD32F369B75009DAEFD /* Build configuration list for PBXNativeTarget "Food Delivery Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16E42FD42F369B75009DAEFD /* Debug */,
+				16E42FD52F369B75009DAEFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		16E42FD62F369B75009DAEFD /* Build configuration list for PBXNativeTarget "Food Delivery ProjectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16E42FD72F369B75009DAEFD /* Debug */,
+				16E42FD82F369B75009DAEFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		16E42FD92F369B75009DAEFD /* Build configuration list for PBXNativeTarget "Food Delivery ProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16E42FDA2F369B75009DAEFD /* Debug */,
+				16E42FDB2F369B75009DAEFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 16E42FAA2F369B74009DAEFD /* Project object */;
+}
